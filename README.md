@@ -186,17 +186,6 @@ These are recommendations derived from the observed patterns; they would need to
 6. Update the Excel file path in the data-loading cell. The original notebook contains a local Windows file path, so it must be changed to the path on your computer or to the uploaded file path in Colab.
 7. Run the notebook cells in order.
 
-## 📁 Repository Structure
-
-```text
-pizza-sales-analysis/
-│
-├── README.md
-├── pizza sales -EDA .ipynb
-├── Data Model - Pizza Sales.xlsx
-└── EDA DOC.pdf
-```
-
 ## 📚 References
 
 - Pizza Sales dataset supplied as `Data Model - Pizza Sales.xlsx`. The project documentation cites Kaggle as the dataset source.
